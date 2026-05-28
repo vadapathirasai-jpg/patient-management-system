@@ -83,7 +83,6 @@ public class Main {
 
         }while(choice != 6);
 
-
        sc.close();
     }
 }
